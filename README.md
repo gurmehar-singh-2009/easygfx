@@ -47,13 +47,10 @@
 |    High    | 2D shape primitives         | Complete |
 |    High    | 3D shape primitives         | Complete |
 |   Medium   | Text Rendering              | Complete |
+|    Low     | Debug panel                 | Complete |
 |    High    | Texture support             | In progress |
-|    Low     | Debug panel                 | In Progress |
-|   Medium   | Entities Support built in   | Planned     |
-|    Low     | WebGL/WebGPU tutorial       | Planned     |
+|   Medium   | Entities Support built in   | In progress     |
 |    Low     | Multiplayer network support | Planned     |
-|    Low     | Audio                       | Discussion  |
-|    Low     | Input Handling              | Discussion  |
 
 ## Documentation
 
