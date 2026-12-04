@@ -92,5 +92,5 @@ engine.onFrame = (renderer, timestamp) => {
 };
 ```
 
-# Screenshots of Demo
-<img width="892" height="589" alt="image" src="https://github.com/user-attachments/assets/8f00391a-27f8-41b3-b5da-8efb53439b86" />
+# Demonstration of PBR Capabilities
+https://github.com/user-attachments/assets/e8e1fb55-3c21-4fdf-8b19-ea54fcfa9bc6
